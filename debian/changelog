@@ -2,4 +2,4 @@ msedit (0.0.0-1) unstable; urgency=medium
 
   * Placeholder; build_src.sh generates the real changelog per suite.
 
- -- Dario Griffo <dariogriffo@gmail.com>  Tue, 29 Dec 2026 12:00:00 +0000
+ -- Fengnan Gao <gao.fengnan@gmail.com>  Tue, 29 Dec 2026 12:00:00 +0000

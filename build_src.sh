@@ -35,7 +35,7 @@ BUILD_DIR="${PACKAGE_NAME}-${msedit_VERSION}"
 # archive download is byte-identical next time. Reuse the earlier release's copy.
 if [ ! -f "$ORIG_TARBALL" ]; then
     for ((b = BUILD_VERSION - 1; b >= 1; b--)); do
-        if wget -q "https://github.com/dariogriffo/msedit-debian/releases/download/${msedit_VERSION}%2B${b}/${ORIG_TARBALL}" -O "$ORIG_TARBALL"; then
+        if wget -q "https://github.com/gaofengnan/msedit-debian/releases/download/${msedit_VERSION}%2B${b}/${ORIG_TARBALL}" -O "$ORIG_TARBALL"; then
             echo "  Reusing $ORIG_TARBALL from release ${msedit_VERSION}+${b}"
             break
         fi
@@ -74,7 +74,7 @@ msedit (${FULL_VERSION}) ${suite}; urgency=medium
 
   * New upstream release ${msedit_VERSION}, built against ${suite}'s ICU.
 
- -- Dario Griffo <dariogriffo@gmail.com>  $(date -R)
+ -- Fengnan Gao <gao.fengnan@gmail.com>  $(date -R)
 EOF2
 
     dpkg-source -b "$BUILD_DIR"

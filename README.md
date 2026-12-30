@@ -1,11 +1,11 @@
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/dariogriffo/msedit-debian/total)
-![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/dariogriffo/msedit-debian/latest/total)
-![GitHub Release](https://img.shields.io/github/v/release/dariogriffo/msedit-debian)
-![GitHub Release Date](https://img.shields.io/github/release-date/dariogriffo/msedit-debian)
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/gaofengnan/msedit-debian/total)
+![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/gaofengnan/msedit-debian/latest/total)
+![GitHub Release](https://img.shields.io/github/v/release/gaofengnan/msedit-debian)
+![GitHub Release Date](https://img.shields.io/github/release-date/gaofengnan/msedit-debian)
 
 <h1>
    <p align="center">
-     <a href="https://www.debian.org/"><img src="https://github.com/dariogriffo/msedit-debian/blob/main/debian-logo.png" alt="Debian Logo" width="104"></a>
+     <a href="https://www.debian.org/"><img src="https://github.com/gaofengnan/msedit-debian/blob/main/debian-logo.png" alt="Debian Logo" width="104"></a>
      <br>Microsoft Edit for Debian
    </p>
 </h1>
@@ -15,9 +15,11 @@
 
 # Microsoft Edit for Debian
 
+> Fork of [dariogriffo/msedit-debian](https://github.com/dariogriffo/msedit-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 This repository contains build scripts to produce the _unofficial_ Debian and
 Ubuntu packages (.deb) for [Microsoft Edit](https://github.com/microsoft/edit)
-hosted at [deb.griffo.io](https://deb.griffo.io)
+hosted at [deb.gaofn.xyz](https://deb.gaofn.xyz)
 
 Edit is a simple editor for simple needs. It pays homage to the classic
 MS-DOS Editor, with a modern interface and input controls similar to VS Code:
@@ -71,15 +73,11 @@ install on Debian. If you're looking for the Edit source code, see
 
 ### The Debian way
 
-> ⚠️ **apt access requires a yearly subscription**
-> ([deb.griffo.io](https://deb.griffo.io)). To use this tool for free, download
-> the .deb files from the [Releases](https://github.com/dariogriffo/msedit-debian/releases) page
-> and install them manually (see below).
-
 ```sh
 sudo install -d -m 0755 /etc/apt/keyrings
-curl -fsSL https://deb.griffo.io/EA0F721D231FDD3A0A17B9AC7808B4DD62C41256.asc | sudo gpg --dearmor --yes -o /etc/apt/keyrings/deb.griffo.io.gpg
-echo "deb [signed-by=/etc/apt/keyrings/deb.griffo.io.gpg] https://deb.griffo.io/apt $(lsb_release -sc 2>/dev/null) main" | sudo tee /etc/apt/sources.list.d/deb.griffo.io.list
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.gpg -o /etc/apt/keyrings/deb.gaofn.xyz.gpg
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.sources -o /etc/apt/sources.list.d/deb.gaofn.xyz.sources
+# Debian 12 (bookworm): fetch deb.gaofn.xyz-bookworm.sources instead
 sudo apt update
 sudo apt install -y msedit
 ```
@@ -87,7 +85,7 @@ sudo apt install -y msedit
 ### Manual Installation
 
 1. Download the `.deb` for your distribution release and architecture from
-   the [Releases](https://github.com/dariogriffo/msedit-debian/releases) page
+   the [Releases](https://github.com/gaofengnan/msedit-debian/releases) page
    (`~trixie_amd64`, `~noble_amd64_ubu`...).
 2. Install it with apt, so the dependencies are pulled in:
 

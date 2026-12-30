@@ -1,11 +1,11 @@
 Source: msedit
 Section: editors
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Build-Depends: debhelper-compat (= 13), ca-certificates, libicu-dev, pkgconf
 Standards-Version: 4.7.0
 Homepage: https://github.com/microsoft/edit
-Vcs-Browser: https://github.com/dariogriffo/msedit-debian
+Vcs-Browser: https://github.com/gaofengnan/msedit-debian
 Rules-Requires-Root: no
 
 Package: msedit
